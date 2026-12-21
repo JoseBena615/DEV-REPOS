@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-image: url(../img/parqueo.jpg);
+    background-size: cover;
+}
+.login-container {
+    background-color: white;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    text-align: center;
+}
+h2 {
+    margin-bottom: 20px;
+}
+input[type="text"], input[type="password"], input[type="email"] , input[type="radio"]  {
+    
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #bfb6b6;
+    border-radius: 5px;
+}
+input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #3274c0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 45px;
+}
+input[type="submit"]:hover {
+    background-color: #4fbcca;
+}
+
+a{
+   text-decoration: none;     
+   border: 1px solid;
+   padding: 10px;
+    font-size: 30px;
+    color: white;
+    background-color: #4CAF50;
+    border-radius: 5px;
+}
