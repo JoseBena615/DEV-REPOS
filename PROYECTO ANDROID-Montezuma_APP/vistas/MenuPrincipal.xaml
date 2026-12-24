@@ -1,0 +1,437 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProyectoTurismoMontezuma.vistas.MenuPrincipal"
+ Title="MenuPrincipal"
+             BackgroundColor="#F8F9FA">
+
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+
+        <ScrollView Grid.Row="0">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                </Grid.RowDefinitions>
+
+                <!-- Header con imagen destacada -->
+                <Frame Grid.Row="0" 
+                   BackgroundColor="White" 
+                   CornerRadius="15" 
+                   Margin="20,20,20,10" 
+                   HasShadow="True">
+                    <StackLayout>
+                        <!-- Título principal -->
+                        <Label Text="TOURIST CR" 
+                           FontSize="28" 
+                           FontAttributes="Bold" 
+                           TextColor="#2E7D32" 
+                           HorizontalOptions="Center" 
+                           Margin="0,10,0,15"/>
+
+                        <!-- Imagen principal (placeholder para canopy) -->
+                        <Frame BackgroundColor="#E8F5E8" 
+                           CornerRadius="12" 
+                           Padding="0" 
+                           HeightRequest="200" 
+                           HasShadow="False">
+                            <Label Text="🌿 Canopy Tours 🌿" 
+                               FontSize="24" 
+                               TextColor="#2E7D32" 
+                               HorizontalOptions="Center" 
+                               VerticalOptions="Center"/>
+                        </Frame>
+
+                        <!-- Indicadores de carousel (decorativo) -->
+                        <StackLayout Orientation="Horizontal" 
+                                 HorizontalOptions="Center" 
+                                 Margin="0,10,0,0">
+                            <Frame BackgroundColor="#2E7D32" 
+                               WidthRequest="8" 
+                               HeightRequest="8" 
+                               CornerRadius="4" 
+                               Margin="2"
+                               HasShadow="False"
+                               Padding="0"/>
+                            <Frame BackgroundColor="#C8E6C9" 
+                               WidthRequest="8" 
+                               HeightRequest="8" 
+                               CornerRadius="4" 
+                               Margin="2"
+                               HasShadow="False"
+                               Padding="0"/>
+                            <Frame BackgroundColor="#C8E6C9" 
+                               WidthRequest="8" 
+                               HeightRequest="8" 
+                               CornerRadius="4" 
+                               Margin="2"
+                               HasShadow="False"
+                               Padding="0"/>
+                            <Frame BackgroundColor="#C8E6C9" 
+                               WidthRequest="8" 
+                               HeightRequest="8" 
+                               CornerRadius="4" 
+                               Margin="2"
+                               HasShadow="False"
+                               Padding="0"/>
+                        </StackLayout>
+                    </StackLayout>
+                </Frame>
+
+                <!-- Pregunta "¿A dónde ir?" -->
+                <Label Grid.Row="1" 
+                   Text="¿A dónde ir?" 
+                   FontSize="22" 
+                   FontAttributes="Bold" 
+                   TextColor="#37474F" 
+                   Margin="25,10,25,15"/>
+
+                <!-- Grid de opciones del menú -->
+                <Grid Grid.Row="2" 
+                  Margin="20,0,20,20" 
+                  RowSpacing="15" 
+                  ColumnSpacing="15">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+
+                    <!-- Primera fila -->
+                    <!-- Atracciones -->
+                    <Frame Grid.Row="0" Grid.Column="0" 
+                       BackgroundColor="White" 
+                       CornerRadius="15" 
+                       HasShadow="True" 
+                       Padding="15"
+                       x:Name="AtraccionesFrame">
+                        <Frame.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnAtraccionesClicked" />
+                        </Frame.GestureRecognizers>
+                        <StackLayout Spacing="10">
+                            <!-- Placeholder para icono -->
+                            <Frame BackgroundColor="#E3F2FD" 
+                               CornerRadius="25" 
+                               WidthRequest="50" 
+                               HeightRequest="50" 
+                               HorizontalOptions="Center" 
+                               HasShadow="False" 
+                               Padding="0">
+                                <Label Text="🏔️" 
+                                   FontSize="24" 
+                                   HorizontalOptions="Center" 
+                                   VerticalOptions="Center"/>
+                            </Frame>
+                            <Label Text="Atracciones" 
+                               FontSize="14" 
+                               FontAttributes="Bold" 
+                               TextColor="#37474F" 
+                               HorizontalOptions="Center"/>
+                        </StackLayout>
+                    </Frame>
+
+                    <!-- Take-a-tour -->
+                    <Frame Grid.Row="0" Grid.Column="1" 
+                       BackgroundColor="White" 
+                       CornerRadius="15" 
+                       HasShadow="True" 
+                       Padding="15"
+                       x:Name="TakeATourFrame">
+                        <Frame.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnTakeATourClicked" />
+                        </Frame.GestureRecognizers>
+                        <StackLayout Spacing="10">
+                            <Frame BackgroundColor="#FFF3E0" 
+                               CornerRadius="25" 
+                               WidthRequest="50" 
+                               HeightRequest="50" 
+                               HorizontalOptions="Center" 
+                               HasShadow="False" 
+                               Padding="0">
+                                <Label Text="🥾" 
+                                   FontSize="24" 
+                                   HorizontalOptions="Center" 
+                                   VerticalOptions="Center"/>
+                            </Frame>
+                            <Label Text="Take-a-tour" 
+                               FontSize="14" 
+                               FontAttributes="Bold" 
+                               TextColor="#37474F" 
+                               HorizontalOptions="Center"/>
+                        </StackLayout>
+                    </Frame>
+
+                    <!-- Ayuda -->
+                    <Frame Grid.Row="0" Grid.Column="2" 
+                       BackgroundColor="White" 
+                       CornerRadius="15" 
+                       HasShadow="True" 
+                       Padding="15"
+                       x:Name="AyudaFrame">
+                        <Frame.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnAyudaClicked" />
+                        </Frame.GestureRecognizers>
+                        <StackLayout Spacing="10">
+                            <Frame BackgroundColor="#E3F2FD" 
+                               CornerRadius="25" 
+                               WidthRequest="50" 
+                               HeightRequest="50" 
+                               HorizontalOptions="Center" 
+                               HasShadow="False" 
+                               Padding="0">
+                                <Label Text="❓" 
+                                   FontSize="24" 
+                                   HorizontalOptions="Center" 
+                                   VerticalOptions="Center"/>
+                            </Frame>
+                            <Label Text="Ayuda" 
+                               FontSize="14" 
+                               FontAttributes="Bold" 
+                               TextColor="#37474F" 
+                               HorizontalOptions="Center"/>
+                        </StackLayout>
+                    </Frame>
+
+                    <!-- Segunda fila -->
+                    <!-- Historia -->
+                    <Frame Grid.Row="1" Grid.Column="0" 
+                       BackgroundColor="White" 
+                       CornerRadius="15" 
+                       HasShadow="True" 
+                       Padding="15"
+                       x:Name="HistoriaFrame">
+                        <Frame.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnHistoriaClicked" />
+                        </Frame.GestureRecognizers>
+                        <StackLayout Spacing="10">
+                            <Frame BackgroundColor="#F3E5F5" 
+                               CornerRadius="25" 
+                               WidthRequest="50" 
+                               HeightRequest="50" 
+                               HorizontalOptions="Center" 
+                               HasShadow="False" 
+                               Padding="0">
+                                <Label Text="📜" 
+                                   FontSize="24" 
+                                   HorizontalOptions="Center" 
+                                   VerticalOptions="Center"/>
+                            </Frame>
+                            <Label Text="Historia" 
+                               FontSize="14" 
+                               FontAttributes="Bold" 
+                               TextColor="#37474F" 
+                               HorizontalOptions="Center"/>
+                        </StackLayout>
+                    </Frame>
+
+                    <!-- Ecología -->
+                    <Frame Grid.Row="1" Grid.Column="1" 
+                       BackgroundColor="White" 
+                       CornerRadius="15" 
+                       HasShadow="True" 
+                       Padding="15"
+                       x:Name="EcologiaFrame">
+                        <Frame.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnEcologiaClicked" />
+                        </Frame.GestureRecognizers>
+                        <StackLayout Spacing="10">
+                            <Frame BackgroundColor="#E8F5E8" 
+                               CornerRadius="25" 
+                               WidthRequest="50" 
+                               HeightRequest="50" 
+                               HorizontalOptions="Center" 
+                               HasShadow="False" 
+                               Padding="0">
+                                <Label Text="🌱" 
+                                   FontSize="24" 
+                                   HorizontalOptions="Center" 
+                                   VerticalOptions="Center"/>
+                            </Frame>
+                            <Label Text="Ecología" 
+                               FontSize="14" 
+                               FontAttributes="Bold" 
+                               TextColor="#37474F" 
+                               HorizontalOptions="Center"/>
+                        </StackLayout>
+                    </Frame>
+
+                    <!-- Geografía -->
+                    <Frame Grid.Row="1" Grid.Column="2" 
+                       BackgroundColor="White" 
+                       CornerRadius="15" 
+                       HasShadow="True" 
+                       Padding="15"
+                       x:Name="GeografiaFrame">
+                        <Frame.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnGeografiaClicked" />
+                        </Frame.GestureRecognizers>
+                        <StackLayout Spacing="10">
+                            <Frame BackgroundColor="#E0F2F1" 
+                               CornerRadius="25" 
+                               WidthRequest="50" 
+                               HeightRequest="50" 
+                               HorizontalOptions="Center" 
+                               HasShadow="False" 
+                               Padding="0">
+                                <Label Text="🌍" 
+                                   FontSize="24" 
+                                   HorizontalOptions="Center" 
+                                   VerticalOptions="Center"/>
+                            </Frame>
+                            <Label Text="Geografía" 
+                               FontSize="14" 
+                               FontAttributes="Bold" 
+                               TextColor="#37474F" 
+                               HorizontalOptions="Center"/>
+                        </StackLayout>
+                    </Frame>
+
+                    <!-- Tercera fila - Sobre Montezuma (centrado) -->
+                    <Frame Grid.Row="2" Grid.Column="1" 
+                       BackgroundColor="White" 
+                       CornerRadius="15" 
+                       HasShadow="True" 
+                       Padding="15"
+                       x:Name="SobreMontezumaFrame">
+                        <Frame.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnSobreMontezumaClicked" />
+                        </Frame.GestureRecognizers>
+                        <StackLayout Spacing="10">
+                            <Frame BackgroundColor="#FFF8E1" 
+                               CornerRadius="25" 
+                               WidthRequest="50" 
+                               HeightRequest="50" 
+                               HorizontalOptions="Center" 
+                               HasShadow="False" 
+                               Padding="0">
+                                <Label Text="🌴" 
+                                   FontSize="24" 
+                                   HorizontalOptions="Center" 
+                                   VerticalOptions="Center"/>
+                            </Frame>
+                            <Label Text="Sobre Montezuma" 
+                               FontSize="14" 
+                               FontAttributes="Bold" 
+                               TextColor="#37474F" 
+                               HorizontalOptions="Center"/>
+                        </StackLayout>
+                    </Frame>
+                </Grid>
+            </Grid>
+        </ScrollView>
+
+        <!-- Barra de navegación inferior -->
+        <Frame Grid.Row="1" 
+           BackgroundColor="White" 
+           CornerRadius="25" 
+           Margin="20,0,20,20" 
+           HasShadow="True"
+           Padding="5">
+            <Grid ColumnSpacing="0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <!-- Botón Inicio -->
+                <Frame Grid.Column="0" 
+                   BackgroundColor="Transparent" 
+                   HasShadow="False" 
+                   Padding="10"
+                   x:Name="InicioFrame">
+                    <Frame.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnInicioClicked" />
+                    </Frame.GestureRecognizers>
+                    <StackLayout Spacing="5">
+                        <Label Text="🏠" 
+                           FontSize="24" 
+                           HorizontalOptions="Center"/>
+                        <Label Text="Inicio" 
+                           FontSize="12" 
+                           TextColor="#37474F" 
+                           HorizontalOptions="Center"/>
+                    </StackLayout>
+                </Frame>
+
+                <!-- Botón Take a Tour -->
+                <Frame Grid.Column="1" 
+                   BackgroundColor="Transparent" 
+                   HasShadow="False" 
+                   Padding="10"
+                   x:Name="TakeATourBottomFrame">
+                    <Frame.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnTakeATourBottomClicked" />
+                    </Frame.GestureRecognizers>
+                    <StackLayout Spacing="5">
+                        <Label Text="📋" 
+                           FontSize="24" 
+                           HorizontalOptions="Center"/>
+                        <Label Text="Take a Tour" 
+                           FontSize="12" 
+                           TextColor="#37474F" 
+                           HorizontalOptions="Center"/>
+                    </StackLayout>
+                </Frame>
+
+                <!-- Botón Mapa -->
+                <Frame Grid.Column="2" 
+                   BackgroundColor="Transparent" 
+                   HasShadow="False" 
+                   Padding="10"
+                   x:Name="MapaFrame">
+                    <Frame.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnMapaClicked" />
+                    </Frame.GestureRecognizers>
+                    <StackLayout Spacing="5">
+                        <Label Text="📍" 
+                           FontSize="24" 
+                           HorizontalOptions="Center"/>
+                        <Label Text="Mapa" 
+                           FontSize="12" 
+                           TextColor="#37474F" 
+                           HorizontalOptions="Center"/>
+                    </StackLayout>
+                </Frame>
+
+                <!-- Botón Cuenta -->
+                <Frame Grid.Column="3" 
+                   BackgroundColor="Transparent" 
+                   HasShadow="False" 
+                   Padding="10"
+                   x:Name="CuentaFrame">
+                    <Frame.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCuentaClicked" />
+                    </Frame.GestureRecognizers>
+                    <StackLayout Spacing="5">
+                        <Label Text="👤" 
+                           FontSize="24" 
+                           HorizontalOptions="Center"/>
+                        <Label Text="Cuenta" 
+                           FontSize="12" 
+                           TextColor="#37474F" 
+                           HorizontalOptions="Center"/>
+                    </StackLayout>
+                </Frame>
+            </Grid>
+        </Frame>
+    </Grid>
+
+
+
+
+
+
+</ContentPage>
