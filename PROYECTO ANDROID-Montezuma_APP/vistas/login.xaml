@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProyectoTurismoMontezuma.vistas.login"
+             BackgroundColor="White">
+
+    <Grid RowDefinitions="Auto,*">
+        <Grid HeightRequest="220" BackgroundColor="#88BC6E" Padding="20">
+            <Label Text="Inicio de Sesión" FontSize="25" FontAttributes="Bold" TextColor="White" HorizontalOptions="End" VerticalOptions="Start" Margin="0,90,0,0"/>
+        </Grid>
+        <Border Grid.Row="1" StrokeThickness="0" Margin="0,-60,0,0" BackgroundColor="White">
+            <Border.StrokeShape>
+                <RoundRectangle CornerRadius="60,0,0,0" />
+            </Border.StrokeShape>
+            <VerticalStackLayout Padding="30" Spacing="25">
+                <Label Text="Nombre de Usuario" TextColor="#2E5F47"/>
+               
+                <Entry BackgroundColor="Transparent" TextColor="#2E5F47" PlaceholderColor="#2E5F47" Placeholder="Digita tu usuario" FontAttributes="Bold" x:Name="usr"/>
+                <Label Text="Contraseña" TextColor="#2E5F47"/>
+                <Entry BackgroundColor="Transparent" TextColor="#2E5F47" PlaceholderColor="#2E5F47" IsPassword="True" Placeholder="Digita tu contraseña" FontAttributes="Bold" x:Name="pwd"/>
+                <Button Text="Acceder" BackgroundColor="#2E5F47" TextColor="White" CornerRadius="10" HeightRequest="45" WidthRequest="150" HorizontalOptions="Center" Margin="0,30,0,0" x:Name="btnLogin"/>
+            </VerticalStackLayout>
+        </Border>
+    </Grid>
+</ContentPage>
