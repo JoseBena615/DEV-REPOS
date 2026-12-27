@@ -1,0 +1,70 @@
+:root {
+    color-scheme: light;
+    --blanco: #fff;
+    --celeste: #8fd3f4;
+    --suave: #eaf7fd;
+    --azul: #0b4f71;
+    --texto: #24414f;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Figtree, system-ui, sans-serif;
+    background: var(--blanco);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+.ancho {
+    width: min(1040px, 92%);
+    margin: auto;
+    
+}
+
+header {
+    border-bottom: 3px solid var(--celeste);
+}
+
+header .ancho {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    font-size: 1.4rem;
+    color: var(--azul);
+}
+
+.cruz {
+    width: 34px;
+    height: 34px;
+    background: var(--celeste);
+    clip-path: polygon(33% 0, 67% 0, 67% 33%, 100% 33%, 100% 67%, 67% 67%, 67% 100%, 33% 100%, 33% 67%, 0 67%, 0 33%, 33% 33%);
+}
+
+nav a {
+    color: var(--azul);
+    text-decoration: none;
+    font-weight: 600;
+    margin-right: 18px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
