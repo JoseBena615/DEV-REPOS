@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIPO DE REGISTRO</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+            background-image: url(../img/fondo.jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 100vh;
+            color: white; /* Texto blanco para que contraste con el fondo */
+        }
+
+        .button {
+            background-color: #34d8bd; /* Verde */
+            border: 3px solid;
+            color: rgb(247, 247, 247);
+            padding: 25px 32px;
+            text-align: center;
+            text-decoration:none;
+            display: inline-block;
+            font-size: 25px;
+            margin: 50px;
+            cursor: pointer;
+            border-radius: 5px;
+            height: 200px;
+            border-radius: 50px;
+            border-color: black;
+            text-shadow: 2px 4px 11px rgba(0, 0, 0, 2); 
+        }
+
+        .button:hover {
+            background-color: #389e8d;
+        }
+
+        h1 {
+            margin-top: 20px;
+            font-size: 36px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* Sombra al texto */
+        }
+
+        #contenedor{
+            background-color: rgba(178, 219, 194, 0.7);
+            
+            padding: 50px;
+            position: absolute;
+            top: 0;
+            right: 0;
+            left: 0;
+        
+        }
+        .contenedorMain{
+            position: relative;
+           
+        
+        }
+    </style>
+</head>
+<body>
+    <h1>Seleccione el tipo de registro</h1>
+
+    <div class="contenedorMain">
+
+        <div id="contenedor">
+            
+            <a href="RegistroUsuario.html" class="button">Registrar nuevo usuario <p><img width="100" src="../img/agregar-contacto.png" alt=""></p></a>
+            <a href="RegistroVehiculos.html" class="button">Registrar nuevo vehiculo <p><img width="100" src="../img/agregar-vehiculo.png.webp" alt=""></p></a>
+            <a href="RegistroParqueos.html" class="button">Registrar nuevo parqueo <p><img width="100" src="../img/parking.png" alt=""></p></a>
+            
+        </div>
+    </div>
+    
+</body>
+</html>

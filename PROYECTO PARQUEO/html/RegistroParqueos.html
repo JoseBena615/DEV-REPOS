@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRO PARQUEO</title>
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <h2>Registro de Parqueos </h2>
+        <form action="Registerpark.php" method="POST">
+
+            <p><label for="namepark">Nombre del parqueo</label></p>
+            <input type="text" name="namePark" id="namepark" required>
+
+
+            <p><label for="NumSpaceRegular">Capacidad espacios regulares </label></p>
+            <input type="number" name="NumSpaceRegular" id="NumSpaceRegular" required>
+
+
+            <p><label for="NumSpaceMoto">Capacidad espacios moto</label></p>
+            <input type="number" name="NumSpaceMoto" id="NumSpaceMoto" required>
+
+
+            <p><label for="NumSpace7600">Capacidad espacios Ley 7600</label></p>
+            <input type="number" name="NumSpace7600" id="NumSpace7600" required>
+            <br><br>
+
+            
+            <input type="submit" name="register" value="Registrar ">
+
+
+
+        </form>
+        
+    </div>
+    
+    
+</body>
+</html>

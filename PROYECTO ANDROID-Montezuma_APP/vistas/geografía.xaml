@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProyectoTurismoMontezuma.vistas.geografía"
+             Title="Historia">
+
+    <Grid>
+
+        <Image Source="fondotextura.png" 
+               Aspect="AspectFill" 
+               Opacity="1"
+               ZIndex="0" />
+
+        <ScrollView>
+            <VerticalStackLayout Padding="20" Spacing="20" ZIndex="1">
+
+                <Label Text="Geografía"
+                       FontSize="22"
+                       FontAttributes="Bold"
+                       HorizontalOptions="Center"
+                       TextColor="Black" />
+
+                <Frame HasShadow="True"
+                       CornerRadius="10"
+                       Padding="0"
+                       HorizontalOptions="Center"
+                       MaximumWidthRequest="520">
+                    <Image Source="geografiafoto.jpg"
+                           Aspect="AspectFill"
+                           HeightRequest="240"
+                           WidthRequest="400" />
+                </Frame>
+
+                <Label Text="¡Montezuma está ubicado en uno de los lugares geológicos más asombrosos de la Tierra! La Fosa de América Central corre a lo largo de la costa del Pacífico a lo largo de la Península de Nicoya, donde una placa oceánica (sección de la corteza terrestre) se sumerge debajo de la placa del Caribe en la que se asienta Montezuma. "
+                       FontSize="14"
+                       TextColor="Black"
+                       HorizontalTextAlignment="Start" />
+
+                <Label Text="En Montezuma, puede ver los restos de un antiguo conjunto de islas formadas por el hotspot de Galápagos que se pegó al borde de la placa del Caribe a través de la acción de movimiento lento de la tectónica. Las rocas de hermosos colores que se ven en las playas de Montezuma registran la evolución de este antiguo arco de islas que se compone de intrigantes basaltos almohadillados, rocas modeladas por vapor caliente y gases, e incluso formaciones compuestas por miles de conchas de pequeñas criaturas marinas antiguas."
+                       FontSize="14"
+                       TextColor="Black"
+                       HorizontalTextAlignment="Start" />
+
+
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>

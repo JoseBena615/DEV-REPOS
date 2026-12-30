@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProyectoTurismoMontezuma.vistas.historia"
+             Title="Historia">
+
+    <Grid>
+
+        <Image Source="fondotextura.png" 
+               Aspect="AspectFill" 
+               Opacity="1"
+               ZIndex="0" />
+
+        <ScrollView>
+            <VerticalStackLayout Padding="20" Spacing="20" ZIndex="1">
+
+                <Label Text="Historia"
+                       FontSize="22"
+                       FontAttributes="Bold"
+                       HorizontalOptions="Center"
+                       TextColor="Black" />
+
+                <Frame HasShadow="True"
+                       CornerRadius="10"
+                       Padding="0"
+                       HorizontalOptions="Center"
+                       MaximumWidthRequest="520">
+                    <Image Source="historiafoto.jpg"
+                           Aspect="AspectFill"
+                           HeightRequest="240"
+                           WidthRequest="400" />
+                </Frame>
+
+                <Label Text="Hace setenta años, Montezuma Costa Rica era el puerto de salida de toda la producción agrícola de la sierra circundante. Era un puerto pequeño, limpio y tranquilo rodeado de naturaleza."
+                       FontSize="14"
+                       TextColor="Black"
+                       HorizontalTextAlignment="Start" />
+
+                <Label Text="A mediados de los años 70 se construyó una carretera que conectaba Paquera, el actual puerto, con Cóbano, la ciudad principal. Como ya no se necesitaba el puerto, Montezuma se transformó primero en un pintoresco pueblo de pescadores y luego en un encantador pueblo bohemio para visitar."
+                       FontSize="14"
+                       TextColor="Black"
+                       HorizontalTextAlignment="Start" />
+
+                <Label Text="La electricidad no estuvo disponible en Montezuma hasta 1986."
+                       FontSize="14"
+                       TextColor="Black"
+                       HorizontalTextAlignment="Start" />
+
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>
